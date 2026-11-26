@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Blog | SimpleBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-auth="required">
+
+    <header class="header">
+        <a href="index.html" class="logo">Simple<span>Blog.</span></a>
+        <nav class="nav" id="nav"></nav>
+    </header>
+
+    <main class="form-container">
+
+        <div class="form-heading">
+            <h1>Edit your story.</h1>
+            <p>Update the title, image or description and save your changes.</p>
+        </div>
+
+        <form id="editForm" enctype="multipart/form-data">
+            <input type="hidden" id="blogId" name="id">
+
+            <div class="form-group">
+                <label for="title">Blog Title</label>
+                <input type="text" id="title" name="title"
+                       placeholder="Enter your blog title"
+                       required maxlength="255">
+            </div>
+
+            <div class="form-group">
+                <label>Current Image</label>
+                <img id="imagePreview" class="image-preview" alt="Current image">
+
+                <label for="image" style="margin-top:15px;">Upload a new image</label>
+                <input type="file" id="image" name="image"
+                       accept="image/jpeg,image/png,image/webp,image/gif">
+                <p class="form-hint">JPG, PNG, WEBP or GIF — max 5 MB. Leave empty to keep the current image.</p>
+
+                <p class="or-divider">or</p>
+
+                <label for="image_url">Unsplash Image URL</label>
+                <input type="url" id="image_url" name="image_url"
+                       placeholder="https://images.unsplash.com/photo-...?w=800"
+                       maxlength="500"
+                       pattern="https://images\.unsplash\.com/.*"
+                       title="Use a direct image link from images.unsplash.com">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Blog Description</label>
+                <textarea id="description" name="description" rows="10"
+                          placeholder="Write your blog content here..."
+                          required></textarea>
+            </div>
+
+            <div class="form-actions">
+                <a href="index.html" class="cancel-btn">Cancel</a>
+                <button type="submit" class="submit-btn">Save changes</button>
+            </div>
+
+            <p id="formMessage" class="form-message"></p>
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 SimpleBlog. All rights reserved.</p>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/edit.js"></script>
+</body>
+</html>

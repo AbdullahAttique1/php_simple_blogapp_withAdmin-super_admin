@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SimpleBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-auth="admin">
+
+    <header class="header">
+        <a href="index.html" class="logo">Simple<span>Blog.</span></a>
+        <nav class="nav" id="nav"></nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Dashboard.</h1>
+            <p>Rank blogs and manage accounts.</p>
+        </section>
+
+        <p id="dashMessage" class="form-message"></p>
+
+        <section class="dash-section">
+            <div class="section-heading">
+                <h2>Blog ranking</h2>
+                <span>Top of the list shows first on the home page</span>
+            </div>
+            <ol id="rankList" class="rank-list"></ol>
+        </section>
+
+        <section class="dash-section">
+            <div class="section-heading">
+                <h2>Accounts</h2>
+                <span id="userCount"></span>
+            </div>
+            <div class="table-wrap">
+                <table class="dash-table">
+                    <thead>
+                        <tr><th>Name</th><th>Email</th><th>Role</th><th>Blogs</th><th></th></tr>
+                    </thead>
+                    <tbody id="userRows"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 SimpleBlog. All rights reserved.</p>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

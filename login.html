@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SimpleBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-auth="guest">
+
+    <header class="header">
+        <a href="login.html" class="logo">Simple<span>Blog.</span></a>
+        <nav class="nav" id="nav"></nav>
+    </header>
+    <main class="form-container auth">
+
+        <div class="form-heading">
+            <h1>Log in.</h1>
+            <p>Log in to read and write stories.</p>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Your password" required>
+            </div>
+
+            <button type="submit" class="submit-btn full">Log in</button>
+
+            <p id="formMessage" class="form-message"></p>
+
+            <p class="auth-switch">No account yet? <a href="signup.html">Sign up</a></p>
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 SimpleBlog. All rights reserved.</p>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/auth-forms.js"></script>
+</body>
+</html>
